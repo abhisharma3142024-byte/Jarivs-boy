@@ -11,5 +11,5 @@ if st.button("Send"):
                                  json={"message": user_input}).
         if response.status_code == 200:
             st.write("Response:", response.text)
-        else:
-            st.write("Error occurred.")
+        else: st.write("Error occurred.")
+    
